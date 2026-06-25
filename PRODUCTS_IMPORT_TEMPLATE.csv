@@ -1,0 +1,4 @@
+name,sku,price,storeId,description,category,stock,status,discountValue,discountType
+Nike Air Max,NIKE-001,129.99,STORE-UUID-HERE,Premium running shoes,Footwear,50,available,10,percentage
+Levi's 501,LEVI-001,79.99,STORE-UUID-HERE,Classic straight jeans,Clothing,30,available,,
+Samsung Galaxy S24,SAM-001,899.99,STORE-UUID-HERE,Latest Samsung flagship,Electronics,15,available,50,fixed

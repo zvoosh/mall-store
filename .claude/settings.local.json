@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(cd C:\\\\Users\\\\dusan\\\\Programming\\\\mallApp; $dirs = @\\(\"src\",\"src/modules\",\"src/modules/auth\",\"src/modules/stores\",\"src/modules/products\",\"src/modules/users\",\"src/modules/analytics\",\"src/modules/search\",\"src/modules/audit\",\"src/modules/upload\",\"src/common\",\"src/common/decorators\",\"src/common/filters\",\"src/common/guards\",\"src/common/interceptors\",\"src/common/pipes\",\"src/common/dto\",\"src/config\",\"src/database\",\"src/database/migrations\"\\); foreach \\($d in $dirs\\) { New-Item -ItemType Directory -Force $d | Out-Null }; echo \"Dirs created\")"
+    ]
+  }
+}
